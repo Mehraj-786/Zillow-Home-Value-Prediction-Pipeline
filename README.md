@@ -38,6 +38,12 @@ zelo/
 ├── best_model_<ModelName>.pkl
 └── Zillow_Final_Pipeline.py
 Model Evaluation Metrics
+Download dataset from kaggle 
+https://www.kaggle.com/competitions/zillow-prize-1/data
+train_2016_v2.csv
+train_2017.csv
+properties_2016.csv
+properties_2017.csv
 
 Each model is evaluated using:
 
